@@ -32,7 +32,8 @@ const FormHorario = () => {
   const [showForm, setShowForm] = useState(false)
 
   const form = useForm<HorarioZodSchema>({
-    resolver: zodResolver(horarioZodSchema),
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    resolver: zodResolver(horarioZodSchema) as any,
     defaultValues: {
       asignatura: "",
       profesor: "",

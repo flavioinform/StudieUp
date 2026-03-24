@@ -59,9 +59,7 @@ export type CreateTaskZodSchema = z.infer<typeof createTaskZodSchema>
 //form chat
 
 export const messageZodSchema = z.object({
-  text: z.string().trim().min(1, "ingrese algun texto ")
-
-
+  text: z.string().trim().optional()
 })
 
 export type MessageZodSchema = z.infer<typeof messageZodSchema>

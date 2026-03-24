@@ -7,7 +7,6 @@ import { a as three } from '@react-spring/three'
 
 // ─── Palette ───
 const EDU_BLUE = '#324e7aff'
-const EDU_GREEN = '#630c63ff'
 const EDU_AMBER = '#a30882ff'
 const EDU_PINK = '#a30a7dff'
 const EDU_VIOLET = '#8b5cf6'

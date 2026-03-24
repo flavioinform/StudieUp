@@ -1,5 +1,5 @@
 import { useAuthActions } from "@/hooks/use-auth-actions"
-import { Book, Calendar, Coins, LayoutDashboard, LogOut, MessageCircle, Moon, Pencil, Sun, Timer, User } from "lucide-react"
+import { Book, Calendar, Coins, LayoutDashboard, LogOut, MessageCircle, Pencil, Timer, User } from "lucide-react"
 import { NavLink } from "react-router"
 import { Button } from "./ui/button"
 import { cn } from "@/lib/utils"

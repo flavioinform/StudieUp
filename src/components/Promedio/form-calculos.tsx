@@ -17,7 +17,8 @@ const FormCalculo = () => {
 
 
   const form = useForm<PromedioZodSchema>({
-    resolver: zodResolver(promedioZodSchema),
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    resolver: zodResolver(promedioZodSchema) as any,
     defaultValues: {
       notas: [{ valor: 1, porcentaje: 0 }]
     }

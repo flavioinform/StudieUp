@@ -16,23 +16,22 @@ lastMessage:LastMessage | null
 
 }
 
-// Interface para el último mensaje en un room
-
-export interface LastMessage{
-
-
-    text:string
-    senderId:string
-    timestamp:Timestamp | FieldValue
-
+export interface LastMessage {
+    text?: string
+    senderId: string
+    timestamp: Timestamp | FieldValue
+    fileUrl?: string
+    fileName?: string
+    fileType?: string
 }
+
 // Interface para Mensaje
-
-export interface Message{
-
-    id:string
-    text:string
-    senderId:string
-    timestamp:Timestamp | FieldValue
-
+export interface Message {
+    id: string
+    text?: string
+    senderId: string
+    timestamp: Timestamp | FieldValue
+    fileUrl?: string
+    fileName?: string
+    fileType?: string
 }

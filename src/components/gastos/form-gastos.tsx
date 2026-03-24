@@ -122,7 +122,8 @@ const FormGastos = () => {
   const { gastos, createGastos, deleteGastos } = useGastosActions()
 
   const form = useForm<CreateGastoInput>({
-    resolver: zodResolver(createGastoSchema),
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    resolver: zodResolver(createGastoSchema) as any,
     defaultValues: {
       title: "",
       fecha: "",
@@ -374,7 +375,7 @@ const FormGastos = () => {
             .sort((a, b) => new Date(b.fecha).getTime() - new Date(a.fecha).getTime())
             .map((gasto) => {
               const cat = getCatInfo(gasto.categoria)
-              const color = CATEGORIA_COLORS[gasto.categoria] || CATEGORIA_COLORS.otros
+              const color = CATEGORIA_COLORS[gasto.categoria as keyof typeof CATEGORIA_COLORS] || CATEGORIA_COLORS.otros
 
               return (
                 <Card
